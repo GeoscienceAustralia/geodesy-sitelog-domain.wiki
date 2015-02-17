@@ -1,3 +1,3 @@
 Welcome to the geodesy-sitelog-domain wiki!
 
-[[don't click here|work in progress]]
+[[-- work in progress, don't click here --|work in progress]]
