@@ -1,6 +1,4 @@
-##  geodesyml-java-bindings
-
-A Java Bindings Library for GeodesyML v0.1.2
+## A Java Bindings Library for GeodesyML v0.1.2
 
 ### Background
 
